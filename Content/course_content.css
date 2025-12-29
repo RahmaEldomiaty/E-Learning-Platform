@@ -1,0 +1,189 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter',sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.course-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 380px;
+    background: #252641;
+    color: #e2e8f0;
+    padding: 3rem 2rem;
+    position: fixed;
+    height: 100%;
+    overflow-y: auto;
+    box-shadow: 8px 0 30px rgba(0,0,0,0.15);
+}
+
+.course-header h2 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.instructor {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.section-title {
+    color: #49BBBD;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 35px 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #334155;
+}
+
+#instructor {
+    text-decoration-line: none;
+}
+
+.lesson {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 22px;
+    border-radius: 14px;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin: 8px 0;
+    transition: all 0.35s ease;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+    .lesson:hover {
+        background: #1e293b;
+        color: white;
+        transform: translateX(8px);
+    }
+
+    .lesson.active {
+        background: #49BBBD;
+        color: white;
+        font-weight: 600;
+    }
+
+    .lesson.quiz {
+        color: #fcd34d;
+    }
+
+        .lesson.quiz::before {
+            content: "🏆";
+            color: #fcd34d;
+            width: 10px;
+        }
+
+.main-content {
+    margin-left: 380px;
+    flex: 1;
+    padding: 4rem 3rem;
+    background: #f8fafc;
+}
+
+#content-area {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.welcome-screen {
+    text-align: center;
+    padding: 120px 40px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+}
+
+    .welcome-screen h1 {
+        font-size: 48px;
+        color: #1e293b;
+        margin-bottom: 16px;
+    }
+
+    .welcome-screen p {
+        font-size: 20px;
+        color: #64748b;
+    }
+
+.video-container {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+}
+
+.video-header {
+    padding: 32px 40px;
+    background: #f0f9ff;
+    border-bottom: 1px solid #e0e7ff;
+}
+
+    .video-header h1 {
+        font-size: 36px;
+        color: #1e293b;
+    }
+
+.local-video {
+    width: 100%;
+    height: 680px;
+    background: #000;
+    display: block;
+}
+
+@media (max-width:1024px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 2rem;
+    }
+
+    .local-video {
+        height: 300px;
+    }
+}
+
+.take-quiz-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(135deg, #49BBBD, #06b6d4);
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 18px 48px;
+    border-radius: 16px;
+    text-decoration: none;
+    box-shadow: 0 10px 30px rgba(73, 187, 189, 0.4);
+    transition: all 0.3s ease;
+}
+
+    .take-quiz-btn:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 15px 35px rgba(73, 187, 189, 0.5);
+        background: linear-gradient(135deg, #06b6d4, #0891b2);
+    }
+
+    .take-quiz-btn i {
+        font-size: 28px;
+    }

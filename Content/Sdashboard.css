@@ -1,0 +1,217 @@
+﻿*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.student-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.student-sidebar {
+    width: 260px;
+    background: #252641;
+    color: #e2e8f0;
+    padding: 2rem 1.5rem;
+}
+
+.student-logo h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.bracket {
+    color: white;
+}
+
+.student-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+    .nav-item:hover,
+    .nav-item.active {
+        background: #1e293b;
+        color: white;
+    }
+
+    .nav-item.logout {
+        color: #FFFFFF;
+        margin-top: auto;
+    }
+
+.student-main {
+    flex: 1;
+    padding: 3rem;
+}
+
+.student-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+    .student-header h1 {
+        font-size: 32px;
+        font-weight: 700;
+        color: #49BBBD;
+    }
+
+.student-profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 3px solid #49BBBD;
+}
+
+.name {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.stat-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+    .stat-card h3 {
+        font-size: 2.4rem;
+        font-weight: 700;
+    }
+
+    .stat-card p {
+        color: #64748b;
+    }
+
+.icon-green {
+    color: #49BBBD;
+    font-size: 2.6rem;
+}
+
+.icon-orange {
+    color: #F48C06;
+    font-size: 2.6rem;
+}
+
+.section h2 {
+    font-size: 26px;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.courses-list, .quiz-table {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.course-row {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    background: white;
+    padding: 1.4rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+    .course-row img {
+        width: 60px;
+        height: 60px;
+        border-radius: 12px;
+        object-fit: cover;
+    }
+
+.progress-bar {
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 5px;
+    overflow: hidden;
+    flex: 1;
+    margin: 8px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #252641;
+}
+
+#quizzes {
+    margin-top: 90px;
+}
+
+.quiz-item {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    align-items: center;
+    background: white;
+    padding: 1.4rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.quiz-title {
+    font-weight: 600;
+}
+
+.quiz-score.success {
+    color: #252641;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .student-wrapper {
+        flex-direction: column;
+    }
+
+    .student-sidebar {
+        width: 100%;
+        padding: 1.5rem;
+    }
+}

@@ -1,0 +1,90 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+}
+
+#site-header {
+    background: #fff;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+    padding: 18px 0;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 28px;
+    gap: 20px;
+}
+
+
+#brand-logo {
+    font-weight: 700;
+    color: #0ea5a1;
+    padding: 12px 16px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ecfeff, transparent);
+    flex-shrink: 0;
+}
+
+
+#main-nav {
+    display: flex;
+    gap: 28px;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+    #main-nav a {
+        color: #334155;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 8px 12px;
+        transition: color 0.3s ease, background 0.3s ease;
+        border-radius: 8px;
+    }
+
+        #main-nav a:hover {
+            color: #0ea5a1;
+            background: rgba(14, 165, 161, 0.1);
+        }
+
+
+#user-profile {
+    color: #334155;
+    font-weight: 500;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#dashboard {
+    text-decoration-line: none;
+}
+
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #main-nav {
+        justify-content: flex-start;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    #user-profile {
+        align-self: flex-end;
+    }
+}

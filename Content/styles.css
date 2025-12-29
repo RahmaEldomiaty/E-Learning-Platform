@@ -1,0 +1,420 @@
+﻿/* Reset + utilities */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+}
+
+.ground {
+    width: 100%;
+    height: 600px;
+    background: url("https://images.pexels.com/photos/3771074/pexels-photo-3771074.jpeg") center/cover no-repeat;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.course-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.course-left {
+    width: 65%;
+}
+
+.course-right {
+    width: 35%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    line-height: 2;
+}
+
+#course-include {
+    list-style-position: inside; /* يجعل الدائرة داخل مساحة النص */
+    list-style-type: disc; /* شكل الدائرة */
+    padding-left: 20px; /* المسافة من اليسار */
+    direction: ltr; /* يضمن اتجاه القائمة من الشمال لليمين */
+}
+
+.rating-box {
+    line-height: 2;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+    .rating-box h3 i {
+        margin-right: 8px;
+        color: #49bbbd; /* غيري اللون لو حبيتي */
+    }
+
+button {
+    padding: 10px 16px;
+    background: #ececec;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+/* الحاوية اللي فيها الأزرار */
+.course-left {
+    display: flex;
+    flex-direction: column; /* يحافظ على ترتيب العناصر الأخرى تحت الزرار */
+    gap: 15px;
+}
+
+/* حاوية الأزرار فقط */
+.button-group {
+    display: flex;
+    gap: 10px; /* المسافة بين الأزرار */
+    margin-bottom: 20px;
+}
+
+/* تنسيق الزر العام */
+.tab-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e6e6e6;
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    /* تأثير عند المرور على الزر */
+    .tab-btn:hover {
+        background-color: #d4d4d4;
+    }
+
+/* الزر النشط */
+.active-btn {
+    background-color: #49bbbd;
+    color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* تأثير الضغط */
+.tab-btn:active {
+    transform: scale(0.98);
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.course-name {
+    color: #49bbbd;
+}
+
+.course-overview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 50px;
+    background: linear-gradient(135deg, #eef2fc, #fdfbfb);
+    border-radius: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.course-text {
+    flex: 1;
+    min-width: 320px;
+}
+
+    .course-text h2 {
+        font-size: 36px;
+        color: #49bbbd;
+        margin-bottom: 25px;
+        font-weight: 800;
+        line-height: 1.2;
+    }
+
+    .course-text p {
+        font-size: 17px;
+        color: #444;
+        line-height: 1.9;
+        margin-bottom: 25px;
+    }
+
+    .course-text ul {
+        list-style: disc inside;
+        color: #555;
+        font-size: 16px;
+        list-style-position: inside; /* يجعل الدائرة داخل مساحة النص */
+        list-style-type: disc; /* شكل الدائرة */
+        padding-left: 20px; /* المسافة من اليسار */
+        direction: ltr; /* يضمن اتجاه القائمة من الشمال لليمين */
+    }
+
+        .course-text ul li {
+            margin-bottom: 12px;
+            padding-left: 5px;
+        }
+
+.course-image {
+    flex: 1;
+    min-width: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    .course-image img {
+        width: 100%;
+        max-width: 520px;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        object-fit: cover;
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+        .course-image img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+        }
+
+/* زر التسجيل (اختياري) */
+.enroll-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 35px;
+    background-color: #49bbbd;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+    .enroll-btn:hover {
+        background-color: 49BBBD;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+/* Responsive للتابلت */
+@media (max-width: 992px) {
+    .course-overview {
+        padding: 35px;
+        gap: 35px;
+    }
+
+    .course-text h2 {
+        font-size: 30px;
+    }
+}
+
+/* Responsive للموبايل */
+@media (max-width: 768px) {
+    .course-overview {
+        flex-direction: column-reverse;
+        padding: 20px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .course-text h2 {
+        font-size: 26px;
+    }
+
+    .course-text p,
+    .course-text ul {
+        font-size: 15px;
+    }
+
+    .course-image img {
+        max-width: 100%;
+    }
+
+    .enroll-btn {
+        margin-top: 20px;
+    }
+}
+
+.feedback-form-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 35px 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    font-family: "Arial", sans-serif;
+}
+
+    .feedback-form-container h2 {
+        font-size: 26px;
+        color: #49bbbd;
+        margin-bottom: 20px;
+    }
+
+.feedback-form input,
+.feedback-form textarea {
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+    .feedback-form input:focus,
+    .feedback-form textarea:focus {
+        border-color: #49bbbd;
+        box-shadow: 0 0 5px rgba(74, 115, 255, 0.3);
+    }
+
+.feedback-form button {
+    padding: 12px 30px;
+    background-color: #49bbbd;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    .feedback-form button:hover {
+        background-color: #49bbbd;
+        transform: translateY(-2px);
+    }
+
+/* Responsive */
+@media (max-width: 500px) {
+    .feedback-form-container {
+        padding: 25px 20px;
+    }
+
+        .feedback-form-container h2 {
+            font-size: 22px;
+        }
+}
+.feedback-form-container label,
+.feedback-form-container span {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #444;
+}
+
+.feedback-form-container input[type="text"],
+.feedback-form-container textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+    .feedback-form-container input[type="text"]:focus,
+    .feedback-form-container textarea:focus {
+        outline: none;
+        border-color: #4f46e5;
+    }
+
+/* زر الإرسال */
+.feedback-form-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #49bbbd;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+    .feedback-form-container input[type="submit"]:hover {
+        background: #49bbbd;
+    }
+/* ===== Feedback List ===== */
+.feedback-list {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+    .feedback-list h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #222;
+    }
+
+.feedback-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+    .feedback-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .feedback-card h4 {
+        margin-bottom: 10px;
+        color: #4f46e5;
+    }
+
+    .feedback-card p {
+        color: #555;
+        line-height: 1.6;
+    }
+/* ===== Load Feedback Button ===== */
+.load-feedback {
+    text-align: center;
+    margin: 30px 0 60px;
+}
+
+.load-feedback-btn {
+    padding: 12px 30px;
+    background: #16a34a;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+    .load-feedback-btn:hover {
+        background: #15803d;
+        transform: scale(1.05);
+    }

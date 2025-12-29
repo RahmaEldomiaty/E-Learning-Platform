@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instructor Dashboard • Devio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Content/Idashboard.css" />
+</head>
+<body>
+
+    <div id="navbar"></div>
+
+    <div class="instructor-wrapper">
+
+        <!-- Sidebar -->
+        <aside class="instructor-sidebar">
+            <div class="instructor-logo">
+                <h2><span class="bracket">&lt;/&gt;</span> Devio</h2>
+            </div>
+            <nav class="instructor-nav">
+                <a href="#profile" class="nav-item active"> Profile</a>
+                <a href="#courses" class="nav-item"> My Courses</a>
+                <a href="#logout" class="nav-item logout"> Logout</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="instructor-main">
+
+            <!-- Instructor Header -->
+            <header class="instructor-header" id="profile">
+                <div class="instructor-info">
+                    <img src="images/instructor.jpg" alt="Dr. Andrew" class="instructor-avatar" />
+                    <div>
+                        <h1>Dr. Andrew Ng</h1>
+                        <p class="email">Andrew@devio.com</p>
+                        <p class="specialty">Senior Machine Learning Engineer • PhD in AI</p>
+                        <div class="social-links">
+                            <a href="www.linkedin.com/in/rahma-eldomiaty-a6b951203" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="Rahma_CV.pdf" class="cv-btn" target="_blank">
+                    Download CV
+                </a>
+            </header>
+
+            <!-- Description -->
+            <section class="description-section">
+                <h2>About Me</h2>
+                <p>
+                    Passionate educator and AI researcher with over 10 years of experience in machine learning and software engineering.
+                    Published 20+ research papers and taught thousands of students worldwide. Specialized in Deep Learning, NLP, and MLOps.
+                </p>
+            </section>
+
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <img src="images/coursee.png" alt="Courses">
+                    </div>
+                    <div class="stat-info">
+                        <h3>3</h3>
+                        <p>Published Courses</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- My Courses -->
+            <section class="section" id="courses">
+                <h2>My Courses</h2>
+                <div class="courses-list">
+                    <div class="course-row">
+                        <img src="https://plus.unsplash.com/premium_photo-1677094310956-7f88ae5f5c6b?w=600" alt="ML">
+                        <div class="course-info">
+                            <a href="course_page.html" id="course_link"> <h4>Machine Learning and Data Science</h4> </a>
+                        </div>
+                    </div>
+                    <div class="course-row">
+                        <img src="https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?w=600" alt="DL">
+                        <div class="course-info">
+                            <h4>Deep Learning with PyTorch</h4>
+                        </div>
+                    </div>
+                    <div class="course-row">
+                        <img src="https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?w=600" alt="NLP">
+                        <div class="course-info">
+                            <h4>Natural Language Processing</h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+     fetch('nav.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('navbar').innerHTML = data;
+    });
+    </script>
+
+
+
+    <script src="Idashboard.js"></script>
+</body>
+</html>

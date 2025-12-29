@@ -1,0 +1,128 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+}
+
+#site-footer {
+    background: #252641;
+    color: white;
+    text-align: center;
+    padding: 60px 28px 40px;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+#footer-logo {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#footer-slogan {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+    .footer-links a {
+        color: white;
+        opacity: 0.8;
+        text-decoration: none;
+        transition: opacity 0.3s, color 0.3s;
+    }
+
+        .footer-links a:hover {
+            opacity: 1;
+            color: #0ea5a1;
+        }
+
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.social-icon {
+    color: white;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    transition: background 0.3s, transform 0.3s;
+}
+
+    .social-icon:hover {
+        background: #0ea5a1;
+        transform: scale(1.1);
+        color: white;
+    }
+
+
+#footer-bottom {
+    opacity: 0.7;
+    font-size: 13px;
+}
+
+
+@media (max-width: 600px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .footer-social {
+        gap: 12px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    #main-nav {
+        display: none;
+    }
+
+    #carousel-track {
+        gap: 16px;
+    }
+
+    .course-card {
+        min-width: 280px;
+    }
+}

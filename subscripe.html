@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscribe Pricing</title>
+    <link rel="stylesheet" href="Content/subscribe.css">
+</head>
+<body>
+
+    <div id="navbar"></div>
+
+
+    <!-- Title -->
+    <h1 class="title">Subscribe pricing</h1>
+
+    <!-- Pricing Section -->
+    <section class="pricing-container">
+
+        <!-- Free Plan -->
+        <div class="card">
+            <h3 class="label">Free Courses</h3>
+            <h2 class="price">Free <span>/ Forever</span></h2>
+
+            <ul class="features">
+                <li>✔ Easy access to free courses.</li>
+                <li>✔ Access to quizzes & tests.</li>
+                <li>✔ Progress tracking.</li>
+            </ul>
+
+            <button class="btn" id="freeBtn">Try for free</button>
+        </div>
+
+        <!-- Paid Plan -->
+        <div class="card">
+            <h3 class="label">Paid Courses</h3>
+            <h2 class="price">1500 EGP <span>/ Year</span></h2>
+
+            <ul class="features">
+                <li>✔ More advanced topics.</li>
+                <li>✔ Access to all content.</li>
+                <li>✔ More reliable resources.</li>
+            </ul>
+            
+
+           <button class="btn primary" id="paidBtn"><span > <a style=" text-decoration-line: none; color: #ffffff;" href="pment.aspx" >Subscribe for a Year</a></span></button>
+        </div>
+
+    </section>
+
+    <script src="subscribe.js"></script>
+
+    <div id="footer"></div>
+
+
+    <script>
+     fetch('nav.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('navbar').innerHTML = data;
+    });
+    </script>
+
+    <script>
+     fetch('footer.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+    </script>
+    <script src="https://code.iconify.design/2/2.2.1/iconify.min.js"></script>
+</body>
+</html>

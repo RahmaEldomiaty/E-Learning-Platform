@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Video Course | Devio</title>
+    <link rel="stylesheet" href="Content/course_content.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+<body>
+    <div id="navbar"></div>
+    <div class="course-wrapper">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="course-header">
+                <h2>CS229: Machine Learning</h2>
+                <a href="Idashboard.html" id="instructor"><p class="instructor">Andrew Ng</p></a>
+            </div>
+
+            <nav class="lessons-list">
+                <div class="section-title">Course Content</div>
+
+                <a href="videos/Lecture1.mp4" class="lesson active" data-video="videos/lecture1.mp4">
+                    Lecture 1 - Introduction
+                </a>
+                <a href="#" class="lesson" data-video="videos/lecture2.mp4">
+                    Lecture 2 - Linear Regression
+                </a>
+                <a href="#" class="lesson" data-video="videos/lecture3.mp4">
+                    Lecture 3 - Logistic Regression
+                </a>
+                <a href="#" class="lesson" data-video="videos/lecture4.mp4">
+                    Lecture 4 - Neural Networks
+                </a>
+                <a href="https://www.geeksforgeeks.org/quizzes/supervised-learning-quiz/" class="lesson quiz" data-quiz="https://www.geeksforgeeks.org/quizzes/supervised-learning-quiz/">
+                    Quiz 1 - Supervised Learning
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div id="content-area">
+                <div class="welcome-screen">
+                    <h1>Welcome to Your Course</h1>
+                    <p>Click any lecture from the sidebar</p>
+                    <i class="fas fa-play-circle fa-3x" style="margin-top:40px; color:#49BBBD;"></i>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="course_content.js"></script>
+    <script>
+     fetch('nav.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('navbar').innerHTML = data;
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+﻿/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #f8fafc;
+    color: #0f172a;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+    animation: fadeUp 1s ease forwards;
+    opacity: 0;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TITLES */
+section h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    animation-delay: 0.2s;
+}
+
+/* CULTURE */
+.culture {
+    animation-delay: 0.3s;
+}
+
+    .culture p {
+        color: #475569;
+        margin-top: 10px;
+    }
+
+/* WORK STYLE */
+.work-style {
+    animation-delay: 0.4s;
+}
+
+.cards {
+    margin-top: 25px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: 0.25s;
+    text-align: center;
+}
+
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+    }
+
+.card-icon {
+    font-size: 38px;
+    color: #0ea5a1;
+    margin-bottom: 12px;
+}
+
+/* WHY JOIN */
+.why {
+    animation-delay: 0.5s;
+}
+
+    .why p {
+        color: #475569;
+        margin-bottom: 15px;
+    }
+
+.roles-section {
+    max-width: 1000px;
+    margin: 70px auto;
+    padding: 0 20px;
+    text-align: center;
+    animation: fadeUp 1s ease forwards;
+    opacity: 0;
+}
+
+    .roles-section h2 {
+        font-size: 34px;
+        margin-bottom: 10px;
+        color: #0f172a;
+    }
+
+.roles-intro {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    color: #475569;
+    font-size: 17px;
+}
+
+.roles-grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.role-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    text-align: left;
+    transition: 0.25s;
+}
+
+    .role-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+    }
+
+.role-icon {
+    font-size: 32px;
+    color: #0ea5a1;
+    margin-bottom: 12px;
+}
+
+.role-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #0f172a;
+}
+
+.role-card p {
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* Shared animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* 2️⃣ hero section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    background-image: url("https://plus.unsplash.com/premium_photo-1661266819853-ac00dcaf21d2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Y2FyZWVyfGVufDB8fDB8fHww");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+
+    .hero .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(15, 23, 42, 0.55);
+    }
+
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+    text-align: center;
+    color: white;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+    .hero-content h1 {
+        font-size: 48px;
+        margin-bottom: 15px;
+        color: #dae6f3;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+/* responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+}

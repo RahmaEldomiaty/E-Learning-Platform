@@ -1,0 +1,107 @@
+﻿/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+/* SECTION */
+.role-selection {
+    max-width: 1000px;
+    margin: 200px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+    .role-selection h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+        color: #0ea5a1;
+    }
+
+    .role-selection p {
+        font-size: 18px;
+        margin-bottom: 50px;
+        color: #475569;
+    }
+
+/* ROLE CARDS GRID */
+.role-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* ROLE CARD */
+.role-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+    .role-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+    }
+
+/* ICON */
+.role-icon {
+    font-size: 50px;
+    color: #0ea5a1;
+    margin-bottom: 15px;
+}
+
+/* TITLE */
+.role-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+/* DESCRIPTION */
+.role-card p {
+    font-size: 16px;
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.role-btn {
+    background: #0ea5a1;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+    .role-btn:hover {
+        background: #0c807d;
+    }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .role-selection h1 {
+        font-size: 32px;
+    }
+
+    .role-selection p {
+        font-size: 16px;
+    }
+
+    .role-card {
+        padding: 25px 15px;
+    }
+}

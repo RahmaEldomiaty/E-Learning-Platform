@@ -1,0 +1,137 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background: #f5f8fa;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    margin-top: 150px;
+}
+
+/* LEFT: PAYMENT FORM */
+.payment-box {
+    width: 65%;
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+    .payment-box h2 {
+        margin-bottom: 8px;
+        font-size: 26px;
+        color: #333;
+    }
+
+    .payment-box p {
+        color: #555;
+        margin-bottom: 20px;
+    }
+
+.visa-logo {
+    width: 90px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+    .input-group label {
+        font-size: 14px;
+        display: block;
+        margin-bottom: 6px;
+        color: #444;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+    }
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.checkbox {
+    margin: 10px 0 25px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.confirm-btn {
+    width: 100%;
+    background: #43c3b3;
+    color: #fff;
+    border: none;
+    font-size: 18px;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .confirm-btn:hover {
+        background: #34b2a3;
+    }
+
+/* RIGHT: SUMMARY */
+.summary-box {
+    width: 35%;
+    background: #e7f2fa;
+    padding: 25px;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+    .summary-box img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 12px;
+    }
+
+.summary-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+}
+
+.summary-sub {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.summary-table {
+    width: 100%;
+    margin-top: 10px;
+}
+
+    .summary-table td {
+        padding: 8px 0;
+        font-size: 15px;
+        color: #333;
+    }
+
+        .summary-table td:last-child {
+            text-align: right;
+        }
+
+.total {
+    font-size: 18px;
+    font-weight: bold;
+}

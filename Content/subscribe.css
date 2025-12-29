@@ -1,0 +1,87 @@
+﻿
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+    .profile img {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+    }
+
+/* Title */
+.title {
+    text-align: center;
+    font-size: 38px;
+    margin-top: 40px;
+    color: #1db5a6;
+}
+
+/* Pricing Section */
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 60px;
+    margin-bottom: 100px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.label {
+    font-size: 18px;
+    color: #1db5a6;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+    .price span {
+        font-size: 14px;
+        color: gray;
+    }
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    line-height: 2;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #dff7f5;
+    color: #1db5a6;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    .btn.primary {
+        background: #1db5a6;
+        color: white;
+    }
+
+    .btn:hover {
+        opacity: .9;
+    }
